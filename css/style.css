@@ -53,6 +53,65 @@ img {
 }
 
 /* ============================
+   APARICIÓN AL CARGAR (NAV Y HERO)
+============================ */
+.nav,
+.hero-content,
+.hero-cards,
+.page-hero-content {
+  opacity: 0;
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+body.is-loaded .nav {
+  animation: fadeInUp 0.6s ease forwards;
+}
+
+body.is-loaded .hero-content,
+body.is-loaded .page-hero-content {
+  animation: fadeInUp 0.7s ease 0.15s forwards;
+}
+
+body.is-loaded .hero-cards {
+  animation: fadeInUp 0.7s ease 0.3s forwards;
+}
+
+/* ============================
+   APARICIÓN AL SCROLLEAR
+============================ */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.features .feature-card.reveal:nth-child(2) { transition-delay: 0.12s; }
+.features .feature-card.reveal:nth-child(3) { transition-delay: 0.24s; }
+
+.process-steps .process-step.reveal:nth-child(2) { transition-delay: 0.08s; }
+.process-steps .process-step.reveal:nth-child(3) { transition-delay: 0.16s; }
+.process-steps .process-step.reveal:nth-child(4) { transition-delay: 0.24s; }
+.process-steps .process-step.reveal:nth-child(5) { transition-delay: 0.32s; }
+
+.split-section .split-img.reveal,
+.split-section--duo .split-img.reveal {
+  transition-delay: 0.12s;
+}
+
+.contact-section .contact-info-wrap.reveal {
+  transition-delay: 0.12s;
+}
+
+/* ============================
    BOTONES
 ============================ */
 .btn {
