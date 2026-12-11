@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto | Solterra</title>
+  <meta name="description" content="Contactate con Solterra para comprar aceite de girasol alto oleico o para ofrecer semilla y proyectos de campo.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contacto | Solterra">
+  <meta property="og:description" content="Contactate con Solterra para comprar aceite de girasol alto oleico o para ofrecer semilla y proyectos de campo.">
+  <meta property="og:image" content="images/llenado-planta.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#024960">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Nunito:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav">
+    <div class="nav-inner">
+      <nav class="nav-left">
+        <a href="nosotros.html">Nosotros</a>
+        <a href="catalogo.html">Catálogo</a>
+      </nav>
+
+      <a href="index.html" class="nav-logo">
+        <span class="nav-logo-stack">
+          <img src="images/logo-escudo.png" alt="Solterra" class="nav-logo-escudo">
+          <span class="nav-logo-compacto-wrap">
+            <img src="images/logo-icono.png" alt="" class="nav-logo-compacto nav-logo-compacto--white">
+            <img src="images/logo-icono-dorado.png" alt="" class="nav-logo-compacto nav-logo-compacto--gold">
+          </span>
+        </span>
+      </a>
+
+      <nav class="nav-right">
+        <a href="produccion.html">Producción</a>
+        <a href="contacto.html" class="active">Contacto</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobile-menu-panel" id="mobileMenuPanel">
+      <a href="nosotros.html">Nosotros</a>
+      <a href="catalogo.html">Catálogo</a>
+      <a href="produccion.html">Producción</a>
+      <a href="contacto.html">Contacto</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="page-hero page-hero--big" style="background-image: url('images/recepcion-solterra.jpg');">
+    <div class="hero-overlay"></div>
+    <div class="page-hero-content page-hero-content--big">
+      <h1>Contacto</h1>
+      <p>Contanos qué necesitás y te respondemos a la brevedad.</p>
+    </div>
+  </section>
+
+  <main>
+
+    <!-- TRATO DIRECTO -->
+    <section class="intro-section intro-section--big">
+      <h2>Trato Directo, Sin Intermediarios</h2>
+    </section>
+
+    <!-- FORMULARIO + INFO -->
+    <section class="contact-section">
+
+      <div class="contact-form-wrap">
+        <h2>Dejanos tu mensaje</h2>
+        <p>Completá el formulario y se va a abrir tu correo con todo precargado, listo para enviar.</p>
+
+        <form id="contactoForm">
+          <div class="form-row">
+            <input type="text" id="nombre" placeholder="Nombre y apellido *" required>
+            <input type="text" id="empresa" placeholder="Empresa (opcional)">
+          </div>
+          <div class="form-row">
+            <input type="email" id="email" placeholder="Correo electrónico *" required>
+            <input type="tel" id="telefono" placeholder="Teléfono (opcional)">
+          </div>
+
+          <fieldset class="motivo-fieldset">
+            <legend>¿Nos escribís como...?</legend>
+            <div class="motivo-options">
+              <label><input type="radio" name="motivo" value="Como comprador" checked> Como comprador</label>
+              <label><input type="radio" name="motivo" value="Como productor"> Como productor</label>
+              <label><input type="radio" name="motivo" value="Otra consulta"> Otra consulta</label>
+            </div>
+          </fieldset>
+
+          <textarea id="mensaje" placeholder="Contanos los detalles *" rows="5" required></textarea>
+
+          <span class="form-required-note">* campos obligatorios</span>
+
+          <button type="submit" class="btn btn-dark">Enviar mensaje</button>
+
+          <p class="form-feedback" id="formFeedback" hidden>Se abrió tu correo con el mensaje listo para enviar. Si no ves la pestaña, revisá que el navegador no la haya bloqueado.</p>
+        </form>
+      </div>
+
+      <div class="contact-info-wrap">
+        <h3>Contacto directo</h3>
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=info@agrosolterra.com" target="_blank" rel="noopener" class="contact-email">info@agrosolterra.com</a>
+
+        <div class="contact-category">
+          <div class="feature-icon"><svg viewBox="0 0 24 24"><path d="M3 21V10l5 3V10l5 3V8l5 3v10z"/><path d="M3 21h18"/></svg></div>
+          <div>
+            <h4>Industria alimentaria y gastronomía</h4>
+            <p>Para cotizar el producto o conocer formatos disponibles.</p>
+          </div>
+        </div>
+
+        <div class="contact-category">
+          <div class="feature-icon"><svg viewBox="0 0 24 24"><path d="M12 20v-7"/><path d="M12 13c-4 0-7-3-7-7 4 0 7 3 7 7z"/><path d="M12 13c4 0 7-3 7-7-4 0-7 3-7 7z"/></svg></div>
+          <div>
+            <h4>Producción y semilla</h4>
+            <p>Si tenés un proyecto de campo o producís semilla de girasol alto oleico.</p>
+          </div>
+        </div>
+
+        <div class="contact-social">
+          <h4>Seguinos</h4>
+          <!-- TODO: reemplazar "#" por las URLs reales de cada red -->
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram"><img src="images/instagram.png" alt="Instagram"></a>
+            <a href="#" aria-label="Facebook"><img src="images/facebook.png" alt="Facebook"></a>
+            <a href="#" aria-label="WhatsApp"><img src="images/whatsapp.png" alt="WhatsApp"></a>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner footer-inner--4col">
+
+      <div class="footer-brand">
+        <span class="footer-logo">
+          <img src="images/logo-icono.png" alt="" class="footer-logo-icon">
+          Solterra
+        </span>
+        <p class="footer-copy">© 2026 Solterra · Todos los derechos reservados</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Catálogo</h4>
+        <a href="catalogo.html">Ficha del producto</a>
+        <a href="catalogo.html">Presentación</a>
+        <a href="catalogo.html">Información técnica</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Producción</h4>
+        <a href="produccion.html">Nuestro proceso</a>
+        <a href="produccion.html">Sumate como productor</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Nosotros</h4>
+        <a href="nosotros.html">Nuestra historia</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
