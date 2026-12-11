@@ -65,18 +65,6 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 
   // ============================
-  // VIDEO DEL HERO (fade-in para evitar el flash del frame equivocado al cargar)
-  // ============================
-  const heroVideo = document.querySelector('.hero-video');
-  if (heroVideo) {
-    heroVideo.addEventListener('playing', function () {
-      setTimeout(function () {
-        heroVideo.classList.add('is-ready');
-      }, 150);
-    });
-  }
-
-  // ============================
   // CARRUSEL VERTICAL (fade)
   // ============================
   const carousel = document.getElementById('carouselDistribucion');
