@@ -13,9 +13,29 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 
   // ============================
-  // APARICIÓN EN CASCADA AL CARGAR (nav → hero → tarjetas)
+  // LOADER: tapar la página hasta que el hero esté listo
   // ============================
-  document.body.classList.add('is-loaded');
+  const pageLoader = document.getElementById('pageLoader');
+
+  function revealPage() {
+    if (pageLoader) {
+      pageLoader.classList.add('is-hidden');
+    }
+    document.body.classList.add('is-loaded');
+  }
+
+  const heroVideoEl = document.querySelector('.hero-video');
+
+  if (heroVideoEl && pageLoader) {
+    if (heroVideoEl.readyState >= 2) {
+      revealPage();
+    } else {
+      heroVideoEl.addEventListener('loadeddata', revealPage, { once: true });
+    }
+    setTimeout(revealPage, 4000);
+  } else {
+    revealPage();
+  }
 
   // ============================
   // APARICIÓN AL SCROLLEAR
